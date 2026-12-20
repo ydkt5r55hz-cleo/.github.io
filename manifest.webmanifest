@@ -1,0 +1,15 @@
+{
+  "name": "Watch log",
+  "short_name": "Watch log",
+  "description": "Track films, TV and documentaries you've watched and want to watch.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#26232d",
+  "theme_color": "#26232d",
+  "icons": [
+    { "src": "icon-180.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
